@@ -1,0 +1,36 @@
+{
+  "channels": [
+    {
+      "channel": "@mkbhd",
+      "name": "MKBHD",
+      "scope": "public",
+      "summary_preset": "tech",
+      "check_pinned_videos": 1,
+      "monitor_pinned_replies": true
+    }
+  ],
+  "cookies_file": "cookies.txt",
+  "interval_seconds": 600,
+  "proxy": "",
+  "enable_video_summary": true,
+  "ai_provider": "auto",
+  "summary_preset": "general",
+  "summary_prompt": "",
+  "gemini_api_key": "",
+  "gemini_model": "gemini-3.8-flash",
+  "openai_api_key": "",
+  "openai_base_url": "https://api.deepseek.com/v1",
+  "openai_model": "deepseek-chat",
+  "notify_errors": false,
+  "error_notify_threshold": 12,
+  "wecom_webhooks": [],
+  "wecom_mention_all": true,
+  "dingtalk_webhooks": [],
+  "feishu_webhooks": [],
+  "pushplus_tokens": [],
+  "serverchan_keys": [],
+  "telegram_bots": [],
+  "bark_keys": [],
+  "ntfy_topics": [],
+  "custom_webhooks": []
+}

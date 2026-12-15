@@ -1,0 +1,13 @@
+services:
+  youtube-pinned-monitor:
+    build: .
+    container_name: youtube-pinned-monitor
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Shanghai
+      # 如需在容器内走宿主机或局域网代理，可取消下一行注释或直接在 config.json 中填写 proxy
+      # - HTTPS_PROXY=http://host.docker.internal:7890
+    volumes:
+      - ./config.json:/app/config.json
+      # 如仅监控公开视频无需挂载 cookies.txt；监控会员视频请取消下一行注释
+      # - ./cookies.txt:/app/cookies.txt

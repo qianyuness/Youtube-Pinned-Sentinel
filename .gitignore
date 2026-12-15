@@ -1,0 +1,36 @@
+# ==== 私密配置与账号凭据（严禁提交）====
+config.json
+config.*.json
+!config.example.json
+cookies.txt
+*cookies*.txt
+*.cookie
+.env
+.env.*
+
+# ==== 运行状态与日志 ====
+state.json
+state.tmp
+*.tmp
+*.pid
+*.lock
+*.log
+*.log.*
+logs/
+
+# ==== Python 与系统缓存 ====
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==== 编辑器与操作系统文件 ====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
